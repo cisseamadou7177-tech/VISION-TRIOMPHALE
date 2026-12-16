@@ -162,18 +162,14 @@ ul, ol {
   color: var(--white);
 }
 
-.brand-mark {
-  display: grid;
-  place-items: center;
-  width: 34px;
-  height: 34px;
+.brand-logo {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
   border-radius: 10px;
-  background: linear-gradient(135deg, var(--violet-500), var(--violet-600));
-  color: var(--white);
-  font-weight: 800;
-  font-size: 0.9rem;
-  letter-spacing: 0.02em;
-  box-shadow: 0 4px 12px rgba(139, 92, 246, 0.38);
+  object-fit: cover;
+  border: 1px solid rgba(139, 92, 246, 0.6);
+  box-shadow: 0 4px 12px rgba(139, 92, 246, 0.35);
 }
 
 .header-cta {
@@ -304,6 +300,21 @@ ul, ol {
 .hero-content {
   position: relative;
   text-align: center;
+}
+
+.hero-logo-wrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.hero-logo {
+  width: 88px;
+  height: 88px;
+  border-radius: 20px;
+  object-fit: cover;
+  border: 2px solid rgba(139, 92, 246, 0.7);
+  box-shadow: 0 12px 28px rgba(13, 27, 19, 0.45), 0 0 26px rgba(139, 92, 246, 0.28);
 }
 
 .hero-badges {
